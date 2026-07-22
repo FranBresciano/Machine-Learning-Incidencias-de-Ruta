@@ -4,6 +4,8 @@ Proyecto de tesis que entrena y compara modelos de visión por computadora (PyTo
 
 El objetivo es reducir el trabajo manual de clasificar miles de fotos de campo, tomadas durante inspecciones periódicas, en las categorías que exige el sistema de niveles de servicio del corredor.
 
+> **Alcance del proyecto:** este repositorio es un **sub-proyecto** dentro de una tesis más amplia que diseña un **sistema de gestión de incidencias** para un corredor vial (carga, seguimiento y explotación de las incidencias relevadas en las inspecciones). Acá se aborda específicamente el componente de clasificación automática de fotos por deep learning. El modelo está en una **fase funcional**: el pipeline completo (datos → entrenamiento → evaluación) corre de punta a punta y produce predicciones razonables, pero todavía **no está en un nivel de precisión ni de robustez de producción** — le falta más datos (sobre todo en las clases minoritarias) y más iteraciones de entrenamiento/ajuste antes de integrarse al sistema de gestión final.
+
 ## Contenido
 
 - [Contexto y problema](#contexto-y-problema)
@@ -155,5 +157,6 @@ python Scripts/Training/evaluar_test.py \
 
 ## Limitaciones y trabajo futuro
 
+- **Estado actual: fase funcional, no productiva.** El clasificador es un componente del sistema de gestión de incidencias pensado a nivel de tesis; demuestra que el enfoque funciona de punta a punta, pero todavía necesita más entrenamiento y ajuste antes de poder confiarse como herramienta de clasificación real.
 - El dataset es chico y muy desbalanceado: varias clases tienen menos de 5 ejemplos en total, lo que limita el techo de accuracy alcanzable (~51%) y hace que el modelo prácticamente no aprenda esas clases minoritarias.
-- Posibles próximos pasos: aumentar datos en las clases minoritarias, probar *focal loss* u *oversampling*, agrupar aún más las clases muy chicas o menos críticas, probar arquitecturas más grandes (ConvNeXt, ViT) y validar con test-time augmentation.
+- Posibles próximos pasos: sumar más fotos (sobre todo en las clases minoritarias), probar *focal loss* u *oversampling*, agrupar aún más las clases muy chicas o menos críticas, probar arquitecturas más grandes (ConvNeXt, ViT), validar con test-time augmentation, y eventualmente integrar el modelo como un módulo más dentro del sistema de gestión de incidencias de la tesis.
