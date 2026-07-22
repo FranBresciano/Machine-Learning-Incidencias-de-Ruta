@@ -1,0 +1,148 @@
+=================================================================
+DUPLICATES PLAN  (review before confirming)
+=================================================================
+
+── TYPE 1: Same-class duplicates (19 groups) ─────────
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT34919 - 1758377523315731733556861434263_jpg.jpg
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT34920 - 1758377523315731733556861434263_jpg.jpg
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT35639 - 35369_jpg.jpg
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT35640 - 35640_jpg.jpg
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35659 - 17000_jpg.jpg
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35660 - 17000_jpg.jpg
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35661 - 17000_jpg.jpg
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35663 - 18000__jpg.jpg
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35667 - 18000__jpg.jpg
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35668 - 18000__jpg.jpg
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35818 - 147170_jpg.jpg
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35819 - 147170_jpg.jpg
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33204 - 186.800.jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33205 - 186.800_(2).jpg.jpg
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33865 - 254020-_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT34173 - 254020-_jpg.jpg
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Des2\TT35325 - 166740_Corregido_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Des2\TT35326 - 166740_Corregido_jpg.jpg
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35935 - 20250917_144211_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35936 - 20250917_144211_jpg.jpg
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT33860 - 248240-_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT34164 - 248240-_jpg.jpg
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35586 - 160010_al_430_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35588 - 160010_al_430_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35589 - 160010_al_430_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35590 - 160010_al_430_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35591 - 160010_al_430_jpg.jpg
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35629 - 207740_jpg.jpg
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35630 - 35630_jpg.jpg
+
+  KEEP   Obras de Artes Mayor\OAM Otr1\TT36751 - 6880-_jpg.jpg
+  DELETE Obras de Artes Mayor\OAM Otr1\TT36832 - 6880-_jpg.jpg
+
+  KEEP   Obras de Artes Mayor\OAM Otr1\TT36752 - 6880_jpg.jpg
+  DELETE Obras de Artes Mayor\OAM Otr1\TT36833 - 6880__jpg.jpg
+
+  KEEP   Obras de Artes Mayor\OAM Otr1\TT36796 - 167800_jpg.jpg
+  DELETE Obras de Artes Mayor\OAM Otr1\TT36798 - 167800_jpg.jpg
+
+  KEEP   Obras de Artes Mayor\OAM Otr1\TT36997 - 195380_corregido_jpg.jpg
+  DELETE Obras de Artes Mayor\OAM Otr1\TT36999 - 195380_jpg.jpg
+
+  KEEP   Obras de Artes Mayor\OAM Otr1\TT37193 - 80798_jpg.jpg
+  DELETE Obras de Artes Mayor\OAM Otr1\TT37195 - 80818__jpg.jpg
+
+  KEEP   Obras de Artes Mayor\OAM Otr2\TT33392 - 33392.jpg.jpg
+  DELETE Obras de Artes Mayor\OAM Otr2\TT33393 - 33393.jpg.jpg
+
+  KEEP   Obras de Artes Mayor\OAM Suc\TT36722 - 187200_jpg.jpg
+  DELETE Obras de Artes Mayor\OAM Suc\TT36723 - 187800_jpg.jpg
+
+── TYPE 2: Cross-class duplicates (22 groups) ────────
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35657 - 12000__jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Bac\TT35450 - 12000__jpg.jpg  [class: BTB Bac]
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35652 - 12000_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35654 - 12000_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35655 - 12000_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35656 - 12000_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35658 - 12000_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Bac\TT35653 - 12000_jpg.jpg  [class: BTB Bac]
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35664 - 18000-_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35665 - 18000-_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Bac\TT35662 - 18000-_jpg.jpg  [class: BTB Bac]
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis2\TT35801 - 170120_jpg.jpg  [class: BTB Fis2]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT35283 - 170120_jpg.jpg  [class: BTB Des1]
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT36516 - 13630_jpg.jpg  [class: BTB Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT36517 - 10200_jpg.jpg  [class: BTB Des1]
+
+  KEEP   Banquina Pavimento de Tratamiento Bituminoso\BTB Fis2\TT36715 - 97880_jpg.jpg  [class: BTB Fis2]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Des2\TT36992 - 97880_jpg.jpg  [class: BTB Des2]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT34380 - 34380_jpg.jpg  [class: CMA Fis1]
+  DELETE Banquina Pavimento de Tratamiento Bituminoso\BTB Fis2\TT34381 - 34381_jpg.jpg  [class: BTB Fis2]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33867 - 254140-_jpg.jpg  [class: CMA Ahu]
+  DELETE Obras de Artes Mayor\OAM CMA Bac\TT34174 - 254140-_jpg.jpg  [class: OAM CMA Bac]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT34387 - 34387_jpg.jpg  [class: CMA Bac]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT34388 - 34388_jpg.jpg  [class: CMA Ahu]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35615 - 201_450-580_jpg.jpg  [class: CMA Fis1]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT35616 - 201_450-580_jpg.jpg  [class: CMA Ahu]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT37700 - 213300_corregido_jpg.jpg  [class: CMA Des1]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT37896 - 213300_corregido_jpg.jpg  [class: CMA Ahu]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT33138 - 33138.jpg.jpg  [class: CMA Fis1]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT33137 - 269.050_500.7x3.6.jpg.jpg  [class: CMA Bac]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT34215 - 228480-_jpg.jpg  [class: CMA Bac]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT33846 - 2248_480-_jpg.jpg  [class: CMA Des1]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35679 - 54400_jpg.jpg  [class: CMA Fis1]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT35675 - 54000_jpg.jpg  [class: CMA Bac]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT37919 - 270430_corregido_jpg.jpg  [class: CMA Bac]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT37804 - 270430_corregido_jpg.jpg  [class: CMA Des1]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT34175 - 254180-_jpg.jpg  [class: CMA Fis1]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT33868 - 254180-_jpg.jpg  [class: CMA Des1]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35594 - 162740_Corregido_jpg.jpg  [class: CMA Fis1]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35596 - 162700_Corregido_jpg.jpg  [class: CMA Fis]
+
+  KEEP   Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35619 - 201700_jpg.jpg  [class: CMA Fis1]
+  DELETE Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35620 - 201920_jpg.jpg  [class: CMA Fis]
+
+  KEEP   Obras de Artes Mayor\BTB Sob\TT38108 - T7_pk_98300_hm_4_-_Corregido_jpg.jpg  [class: BTB Sob]
+  DELETE Obras de Artes Mayor\OAM Otr1\TT38443 - 98309_junta_corregida_jpg.jpg  [class: OAM Otr1]
+
+  KEEP   Obras de Artes Mayor\BTB Sob\TT38286 - 38286_jpg.jpg  [class: BTB Sob]
+  DELETE Obras de Artes Mayor\OAM Otr1\TT38439 - 80700_junta_corregida_jpg.jpg  [class: OAM Otr1]
+
+  KEEP   Obras de Artes Mayor\BTB Sob\TT38314 - 205_-_jpg.jpg  [class: BTB Sob]
+  DELETE Obras de Artes Mayor\OAM Suc\TT38313 - 205_-_jpg.jpg  [class: OAM Suc]
+
+  KEEP   Obras de Artes Mayor\OAM Otr1\TT38514 - 98250_desprendimiento_corregido_jpg.jpg  [class: OAM Otr1]
+  DELETE Obras de Artes Mayor\OAM Rev\TT38293 - 38293_jpg.jpg  [class: OAM Rev]
+
+── FOLDER RENAMES (2) ──────────────────────────────
+  RENAME Fotos\Categorias de Incidencias\Senalizacion Vertical\V Dañ  →  Fotos\Categorias de Incidencias\Senalizacion Vertical\V Dan
+  RENAME Fotos\Categorias de Incidencias\Senalizacion Vertical\V DañC  →  Fotos\Categorias de Incidencias\Senalizacion Vertical\V DanC
+
+── TOTALS ───────────────────────────────────────────────────
+  Files to delete : 51
+  Folders to rename: 2

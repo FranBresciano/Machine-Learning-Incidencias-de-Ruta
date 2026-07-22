@@ -1,0 +1,268 @@
+============================================================
+DATASET AUDIT REPORT
+============================================================
+
+── IMAGES PER CLASS ─────────────────────────────────────
+  Accidente a Tercero                     1
+  BMA Des1                               11
+  BMA Des2                                1
+  BMA Fis1                                2
+  BMA Otr                                 3
+  BTB Ahu                                10
+  BTB Bac                                70
+  BTB Dbh                                 3
+  BTB Dcb                                 3
+  BTB Des1                              714
+  BTB Des2                              107
+  BTB Fis1                              267
+  BTB Fis2                               84
+  BTB Hom                                 2
+  BTB Otr                               160
+  BTB Sob                                12
+  CMA Ahu                               457
+  CMA Bac                               360
+  CMA Des1                              149
+  CMA Des2                               45
+  CMA Fis                               288
+  CMA Fis1                              601
+  CMA Otr                               190
+  CTB Fis1                                1
+  Def Def                                62
+  Def Fal                                 6
+  Def Proy                                2
+  Def Ref                                31
+  Def Veg                                 1
+  FDP Arb                                 7
+  FDP Ces                                 3
+  FDP Ero                                15
+  FDP Lim                                 1
+  FDP Map                                 1
+  FDP Obs                                16
+  FDP Res                                55
+  FDP Rpe                                 2
+  H Col                                   4
+  H Desg                                124
+  H Vis                                   1
+  OAM CMA Bac                             1
+  OAM Otr1                              254
+  OAM Otr2                               23
+  OAM Rev                                12
+  OAM Suc                                18
+  OCU BTB                                 4
+  OCU FDP                                35
+  ODR Bal                                 6
+  ODR Cal                                 1
+  ODR Obs                                69
+  ODR Sup                                13
+  ODR Ter                                 1
+  Pki Def                                13
+  SEE Veg                                 1
+  TAB Fal                                 3
+  TAE Fal                                15
+  TAE Rot                                 3
+  V Dañ                                 156
+  V DañC                                 77
+  V Fal                                 110
+  V OxC                                   1
+  V Proy                                  8
+  V Suel                                 19
+  V Suj                                  12
+  V Vis                                   8
+  V proyC                                 4
+
+  Total images: 4739
+
+── DUPLICATE IMAGES ──────────────────────────────────────
+
+  Hash: 008fc8f4d28428511a2d4728f3066935
+    Obras de Artes Mayor\BTB Sob\TT38108 - T7_pk_98300_hm_4_-_Corregido_jpg.jpg
+    Obras de Artes Mayor\OAM Otr1\TT38443 - 98309_junta_corregida_jpg.jpg
+
+  Hash: 01ecdad768b624eca027c8211b90f5c9
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33204 - 186.800.jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33205 - 186.800_(2).jpg.jpg
+
+  Hash: 0242da7e54f74d761e5ca0af0824fb98
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35935 - 20250917_144211_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35936 - 20250917_144211_jpg.jpg
+
+  Hash: 05e644c84e7cd815dcfd32aa9111db2f
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT34388 - 34388_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT34387 - 34387_jpg.jpg
+
+  Hash: 0a56b9d07697ac29c0cf3c7a0ed2d1ee
+    Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT34215 - 228480-_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT33846 - 2248_480-_jpg.jpg
+
+  Hash: 156036a014cd2e5ce5f5906d56228f58
+    Obras de Artes Mayor\OAM Otr1\TT38514 - 98250_desprendimiento_corregido_jpg.jpg
+    Obras de Artes Mayor\OAM Rev\TT38293 - 38293_jpg.jpg
+
+  Hash: 1bf54839fccbcfa9dec2f9918fe3c321
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35620 - 201920_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35619 - 201700_jpg.jpg
+
+  Hash: 1cecd3e00cce253119c295b83f1c864a
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT34380 - 34380_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis2\TT34381 - 34381_jpg.jpg
+
+  Hash: 1e974c61f075f2b10e3800c29908719e
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT35639 - 35369_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT35640 - 35640_jpg.jpg
+
+  Hash: 2c0615db290ca9da0f0ea424ce132e54
+    Obras de Artes Mayor\BTB Sob\TT38286 - 38286_jpg.jpg
+    Obras de Artes Mayor\OAM Otr1\TT38439 - 80700_junta_corregida_jpg.jpg
+
+  Hash: 2c57076dd87af5673c4f9c0e6775d255
+    Obras de Artes Mayor\OAM Suc\TT36722 - 187200_jpg.jpg
+    Obras de Artes Mayor\OAM Suc\TT36723 - 187800_jpg.jpg
+
+  Hash: 2f9c9eb97ba7ea137a0c7ced42194168
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Bac\TT35662 - 18000-_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35664 - 18000-_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35665 - 18000-_jpg.jpg
+
+  Hash: 43042d5bd60aea51f776ebc460901139
+    Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT33137 - 269.050_500.7x3.6.jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT33138 - 33138.jpg.jpg
+
+  Hash: 4fc079a05bc1f4f18723816eea1314ed
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT36517 - 10200_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT36516 - 13630_jpg.jpg
+
+  Hash: 5554f34dad5f0a868bcd5e348af8e201
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Bac\TT35450 - 12000__jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35657 - 12000__jpg.jpg
+
+  Hash: 581a4902401af63ed33c1564378bd937
+    Obras de Artes Mayor\OAM Otr1\TT37193 - 80798_jpg.jpg
+    Obras de Artes Mayor\OAM Otr1\TT37195 - 80818__jpg.jpg
+
+  Hash: 5f98b54d810cf8d4f17705aa6a4504da
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35663 - 18000__jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35667 - 18000__jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35668 - 18000__jpg.jpg
+
+  Hash: 6e859f0bd86b2c5c459f2af97a06c0a7
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT34919 - 1758377523315731733556861434263_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT34920 - 1758377523315731733556861434263_jpg.jpg
+
+  Hash: 704d02a0276605f916052909a992b2f0
+    Calzada Pavimento de Mezcla Asfaltica\CMA Des2\TT35325 - 166740_Corregido_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Des2\TT35326 - 166740_Corregido_jpg.jpg
+
+  Hash: 766493c43e975d16fbf377cb9f4fcf78
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Des1\TT35283 - 170120_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis2\TT35801 - 170120_jpg.jpg
+
+  Hash: 7c31837d4ac8b6bd9d405f389c6dd613
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT35616 - 201_450-580_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35615 - 201_450-580_jpg.jpg
+
+  Hash: 7e8aca5b50d8a94277f79480001df410
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33865 - 254020-_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT34173 - 254020-_jpg.jpg
+
+  Hash: 8cb8a114cce896311426939be5d2e19c
+    Obras de Artes Mayor\OAM Otr1\TT36751 - 6880-_jpg.jpg
+    Obras de Artes Mayor\OAM Otr1\TT36832 - 6880-_jpg.jpg
+
+  Hash: 91515db0b7f3691f7abfeacf9932d811
+    Obras de Artes Mayor\BTB Sob\TT38314 - 205_-_jpg.jpg
+    Obras de Artes Mayor\OAM Suc\TT38313 - 205_-_jpg.jpg
+
+  Hash: 9f93c09fee8f40bed3fbb5bf8b613bee
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Des2\TT36992 - 97880_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis2\TT36715 - 97880_jpg.jpg
+
+  Hash: a67e5dadc9248e3240a40d9bee840508
+    Obras de Artes Mayor\OAM Otr1\TT36752 - 6880_jpg.jpg
+    Obras de Artes Mayor\OAM Otr1\TT36833 - 6880__jpg.jpg
+
+  Hash: b248d263baf9376750bcd3ef1517da11
+    Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT37919 - 270430_corregido_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT37804 - 270430_corregido_jpg.jpg
+
+  Hash: b86bfa4fd85c88bc2b319b969a235a92
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Bac\TT35653 - 12000_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35652 - 12000_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35654 - 12000_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35655 - 12000_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35656 - 12000_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35658 - 12000_jpg.jpg
+
+  Hash: c1e664b19f75f9003f8a498b468a8745
+    Obras de Artes Mayor\OAM Otr1\TT36997 - 195380_corregido_jpg.jpg
+    Obras de Artes Mayor\OAM Otr1\TT36999 - 195380_jpg.jpg
+
+  Hash: cc051ee6ba481cbb9d0290233e884f49
+    Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT33868 - 254180-_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT34175 - 254180-_jpg.jpg
+
+  Hash: cc5388c0233a7562063b44fbb16ad00c
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35818 - 147170_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35819 - 147170_jpg.jpg
+
+  Hash: cce4b25dfd8ba08dbadf12381be5ed7c
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis\TT35596 - 162700_Corregido_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35594 - 162740_Corregido_jpg.jpg
+
+  Hash: d324fc343119b7d71f16217cccff152b
+    Obras de Artes Mayor\OAM Otr2\TT33392 - 33392.jpg.jpg
+    Obras de Artes Mayor\OAM Otr2\TT33393 - 33393.jpg.jpg
+
+  Hash: d36574a3a737fd4df144ca7ce32d9856
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35659 - 17000_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35660 - 17000_jpg.jpg
+    Banquina Pavimento de Tratamiento Bituminoso\BTB Fis1\TT35661 - 17000_jpg.jpg
+
+  Hash: d8af23c0b631b2e2f8bbb5449bc623b2
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT37896 - 213300_corregido_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Des1\TT37700 - 213300_corregido_jpg.jpg
+
+  Hash: dc20ca93f41237333a90ee246c789fa1
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35586 - 160010_al_430_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35588 - 160010_al_430_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35589 - 160010_al_430_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35590 - 160010_al_430_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35591 - 160010_al_430_jpg.jpg
+
+  Hash: e19aecf4dfc91df756fda199229131da
+    Calzada Pavimento de Mezcla Asfaltica\CMA Bac\TT35675 - 54000_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35679 - 54400_jpg.jpg
+
+  Hash: e65cc65fb3e1d36c758e35c5745f3687
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT33860 - 248240-_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT34164 - 248240-_jpg.jpg
+
+  Hash: e774195e0f5d0e8708b7f094c52d0f7b
+    Obras de Artes Mayor\OAM Otr1\TT36796 - 167800_jpg.jpg
+    Obras de Artes Mayor\OAM Otr1\TT36798 - 167800_jpg.jpg
+
+  Hash: e8cecd53abb158eebe081985b986c810
+    Obras de Artes Mayor\OAM CMA Bac\TT34174 - 254140-_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Ahu\TT33867 - 254140-_jpg.jpg
+
+  Hash: fc9ab5a81106f750dbc42e7056caa29b
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35629 - 207740_jpg.jpg
+    Calzada Pavimento de Mezcla Asfaltica\CMA Fis1\TT35630 - 35630_jpg.jpg
+
+  Duplicate groups : 41
+  Affected files   : 92
+
+── CORRUPT FILES ─────────────────────────────────────────
+  No corrupt files found.
+
+── FOLDER ENCODING ISSUES ────────────────────────────────
+  Fotos\Categorias de Incidencias\Senalizacion Vertical\V Dañ
+  Fotos\Categorias de Incidencias\Senalizacion Vertical\V DañC
+
+  Total problematic folders: 2
+
+── SUMMARY ───────────────────────────────────────────────
+  Total images scanned : 4739
+  Classes found        : 66
+  Duplicate groups     : 41
+  Corrupt files        : 0
+  Folder name issues   : 2

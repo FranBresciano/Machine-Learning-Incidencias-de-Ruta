@@ -1,0 +1,131 @@
+
+Accidente a Tercero [1 fotos]
+    (sin subcategoria)                 1 fotos
+
+Banquina Pavimento de Mezcla Asfaltica [17 fotos]
+    BMA Ahu                            0 fotos
+    BMA Bac                            0 fotos
+    BMA Dbh                            0 fotos
+    BMA Dcb                            0 fotos
+    BMA Des1                          11 fotos
+    BMA Des2                           1 fotos
+    BMA Exu1                           0 fotos
+    BMA Fis1                           2 fotos
+    BMA Fis2                           0 fotos
+    BMA Hom                            0 fotos
+    BMA Otr                            3 fotos
+
+Banquina Pavimento de Tratamiento Bituminoso [1420 fotos]
+    BTB Ahu                           10 fotos
+    BTB Bac                           70 fotos
+    BTB Dbh                            3 fotos
+    BTB Dcb                            3 fotos
+    BTB Des1                         714 fotos
+    BTB Des2                         107 fotos
+    BTB Fis1                         267 fotos
+    BTB Fis2                          84 fotos
+    BTB Hom                            2 fotos
+    BTB Otr                          160 fotos
+
+Calzada Pavimento de Mezcla Asfaltica [2090 fotos]
+    CMA Ahu                          457 fotos
+    CMA Bac                          360 fotos
+    CMA Des1                         149 fotos
+    CMA Des2                          45 fotos
+    CMA Exu1                           0 fotos
+    CMA Exu2                           0 fotos
+    CMA Fis                          288 fotos
+    CMA Fis1                         601 fotos
+    CMA Hoy                            0 fotos
+    CMA Otr                          190 fotos
+
+Calzada Pavimento de Tratamiento Bituminoso [1 fotos]
+    CTB Ahu                            0 fotos
+    CTB Bac                            0 fotos
+    CTB Des1                           0 fotos
+    CTB Des2                           0 fotos
+    CTB Exu1                           0 fotos
+    CTB Fis1                           1 fotos
+    CTB Fis2                           0 fotos
+    CTB Hom                            0 fotos
+    CTB Otr                            0 fotos
+
+Defensas Metalicas [102 fotos]
+    DefDef                            62 fotos
+    DefFal                             6 fotos
+    DefProy                            2 fotos
+    DefRef                            31 fotos
+    DefSuc                             0 fotos
+    DefVeg                             1 fotos
+
+Demarcacion Horizontal [129 fotos]
+    HAnch                              0 fotos
+    HCol                               4 fotos
+    HDesg                            124 fotos
+    HVis                               1 fotos
+
+Niveles de Servicios para Faja de Dominio Publico [100 fotos]
+    FDP Aef                            0 fotos
+    FDP Arb                            7 fotos
+    FDP Ces                            3 fotos
+    FDP Def                            0 fotos
+    FDP Ero                           15 fotos
+    FDP Lim                            1 fotos
+    FDP Map                            1 fotos
+    FDP Obs                           16 fotos
+    FDP Res                           55 fotos
+    FDP Rpe                            2 fotos
+    FDP Ssc                            0 fotos
+
+Niveles de servicios para Tachas Reflectivas [21 fotos]
+    TAB Fal                            3 fotos
+    TAB Rot                            0 fotos
+    TAE Fal                           15 fotos
+    TAE Rot                            3 fotos
+
+Obras de Artes Mayor [320 fotos]
+    BTB Sob                           12 fotos
+    OAM CMA Bac                        1 fotos
+    OAM Otr1                         254 fotos
+    OAM Otr2                          23 fotos
+    OAM Rev                           12 fotos
+    OAM Seg                            0 fotos
+    OAM Soc                            0 fotos
+    OAM Suc                           18 fotos
+    OAM Ver                            0 fotos
+
+Obras de Artes Menor [90 fotos]
+    ODR Bal                            6 fotos
+    ODR Cal                            1 fotos
+    ODR Obs                           69 fotos
+    ODR Sup                           13 fotos
+    ODR Ter                            1 fotos
+
+Ocupacion [39 fotos]
+    OCU BTB                            4 fotos
+    OCU FDP                           35 fotos
+
+Parapetos Delineadores Puentes Elementos de encarrilamiento Cordones y otros [1 fotos]
+    SEE Aus                            0 fotos
+    SEE Geo                            0 fotos
+    SEE Ref                            0 fotos
+    SEE Rot                            0 fotos
+    SEE Veg                            1 fotos
+
+Postes Kilometricos [13 fotos]
+    PkiDef                            13 fotos
+    PkiFal                             0 fotos
+
+Senalizacion Vertical [395 fotos]
+    V Dañ                            156 fotos
+    V Fal                            110 fotos
+    VDañC                             77 fotos
+    VOxC                               1 fotos
+    VProy                              8 fotos
+    VSuel                             19 fotos
+    VSuj                              12 fotos
+    VVis                               8 fotos
+    VproyC                             4 fotos
+
+==================================================
+TOTAL: 4739 fotos
